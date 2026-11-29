@@ -2,872 +2,907 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#111111">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Dhodo Indonesia menyediakan jasa pembuatan website profesional, WordPress, jurnal OJS, maintenance, recovery malware, keamanan, dan pengembangan sistem digital.">
-    <meta name="keywords" content="Dhodo Indonesia, jasa website, WordPress, website perusahaan, website sekolah, toko online, jurnal OJS, maintenance website, recovery website">
-    <meta name="author" content="Dhodo Indonesia">
+  <title>DHODO | PT. Dhodo Web Developer</title>
 
-    <title>Dhodo Indonesia | Website & Digital Solutions</title>
+  <meta name="description" content="DHODO adalah holding company yang menaungi Dhoqi Programmer, Dofiri Al-Maduri, dan Dhodo Indonesia.">
+  <meta name="theme-color" content="#101010">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
-<body id="home">
+<body>
 
-<!-- NAVBAR -->
+<!-- =====================================
+     HEADER / NAVIGATION
+===================================== -->
 
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
-    <div class="container">
+<header class="site-header">
+  <div class="container navbar">
 
-        <a class="navbar-brand" href="#home" aria-label="Dhodo Indonesia Beranda">
-            <img
-                src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
-                alt="Logo Dhodo Indonesia"
-                class="brand-logo">
+    <a href="#home" class="brand">
+      <img
+        src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+        alt="Logo DHODO"
+        class="brand-logo-img"
+      >
 
-            <span class="brand-text">
-                <strong>DHODO INDONESIA</strong>
-                <small>Website & Digital Solutions</small>
-            </span>
-        </a>
-
-        <button class="navbar-toggler" type="button"
-            data-bs-toggle="collapse" data-bs-target="#navbarNav"
-            aria-controls="navbarNav" aria-expanded="false"
-            aria-label="Buka menu navigasi">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-
-                <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
-                <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
-                <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
-                <li class="nav-item"><a class="nav-link" href="#maintenance">Maintenance</a></li>
-                <li class="nav-item"><a class="nav-link" href="#keunggulan">Keunggulan</a></li>
-                <li class="nav-item"><a class="nav-link" href="#proses">Proses</a></li>
-                <li class="nav-item">
-                    <a class="nav-link nav-contact" href="#kontak">Hubungi Kami</a>
-                </li>
-
-            </ul>
-        </div>
-    </div>
-</nav>
-
-
-<!-- HERO -->
-
-<header class="hero-section" id="hero">
-    <div class="hero-pattern"></div>
-    <div class="hero-glow"></div>
-
-    <div class="container position-relative">
-        <div class="row align-items-center">
-            <div class="col-lg-9 col-xl-8">
-
-                <div class="hero-badge">
-                    <span></span>
-                    WEBSITE DEVELOPMENT & DIGITAL SOLUTIONS
-                </div>
-
-                <h1 class="hero-title">
-                    DHODO
-                    <span>INDONESIA</span>
-                </h1>
-
-                <div class="hero-line"></div>
-
-                <h2 class="hero-subtitle">
-                    Solusi Website untuk Bisnis dan Institusi Anda
-                </h2>
-
-                <p class="hero-tagline">
-                    Bangun Digitalnya. Kembangkan Bisnisnya.
-                </p>
-
-                <p class="hero-description">
-                    Kami membantu bisnis, lembaga pendidikan, organisasi,
-                    dan institusi membangun kehadiran digital melalui
-                    website profesional, pengembangan sistem, maintenance,
-                    keamanan, serta pemulihan website bermasalah.
-                </p>
-
-                <div class="hero-buttons">
-                    <a class="btn btn-light-primary"
-                       href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20konsultasi%20jasa%20website."
-                       target="_blank" rel="noopener noreferrer">
-                        Konsultasi Sekarang
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-
-                    <a href="#layanan" class="btn btn-outline-light">
-                        Lihat Layanan
-                    </a>
-                </div>
-
-                <div class="hero-values">
-                    <div><i class="bi bi-window-stack"></i><span>Website</span></div>
-                    <div><i class="bi bi-gear"></i><span>Maintenance</span></div>
-                    <div><i class="bi bi-shield-check"></i><span>Security</span></div>
-                    <div><i class="bi bi-arrow-repeat"></i><span>Recovery</span></div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-    <a href="#tentang" class="scroll-down">
-        <span>Jelajahi layanan kami</span>
-        <i class="bi bi-arrow-down"></i>
+      <span class="brand-text">
+        <strong>DHODO</strong>
+        <small>PT. DHODO WEB DEVELOPER</small>
+      </span>
     </a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+    <label for="nav-toggle" class="menu-toggle" aria-label="Buka menu navigasi">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav-menu">
+      <a href="#home">Beranda</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#business">Unit Bisnis</a>
+      <a href="#ecosystem">Ekosistem</a>
+      <a href="#vision">Visi & Misi</a>
+      <a href="#contact" class="nav-contact">
+        Hubungi Kami <span>↗</span>
+      </a>
+    </nav>
+
+  </div>
 </header>
 
 
-<!-- TENTANG -->
+<!-- =====================================
+     HERO SECTION
+===================================== -->
 
-<section class="section section-light" id="tentang">
-    <div class="container">
+<main>
 
-        <div class="section-heading">
-            <span class="section-label">TENTANG DHODO INDONESIA</span>
-            <h2>Teknologi yang Tepat, <span>Solusi yang Berdampak.</span></h2>
-            <div class="heading-line"></div>
-        </div>
+<section class="hero" id="home">
 
-        <div class="row align-items-center g-5">
-            <div class="col-lg-6">
-                <div class="about-content">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
 
-                    <p class="lead-text">
-                        Dhodo Indonesia adalah penyedia layanan
-                        pengembangan website dan solusi digital yang
-                        membantu bisnis serta institusi membangun,
-                        mengelola, dan mengembangkan aset digital mereka.
-                    </p>
+  <div class="container hero-container">
 
-                    <p>
-                        Website bukan sekadar tampilan di internet.
-                        Website dapat menjadi pusat informasi, media
-                        promosi, sarana pelayanan, platform publikasi
-                        ilmiah, hingga bagian penting dari operasional bisnis.
-                    </p>
+    <div class="hero-content">
 
-                    <p>
-                        Kami menyediakan layanan pembuatan website,
-                        penyesuaian desain, pengembangan fitur,
-                        pemeliharaan rutin, hingga penanganan website
-                        yang mengalami gangguan atau masalah keamanan.
-                    </p>
+      <div class="eyebrow">
+        <span class="status-dot"></span>
+        HOLDING COMPANY
+      </div>
 
-                    <div class="quote-box">
-                        <i class="bi bi-quote"></i>
-                        <p>
-                            Website yang baik bukan hanya terlihat
-                            profesional, tetapi juga mudah digunakan,
-                            terawat, dan mendukung tujuan Anda.
-                        </p>
-                    </div>
+      <h1>
+        Building<br>
+        <span>Digital</span><br>
+        Possibilities.
+      </h1>
 
-                    <a href="#kontak" class="text-link">
-                        Ceritakan kebutuhan website Anda
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
+      <p class="hero-description">
+        DHODO merupakan perusahaan induk yang menaungi
+        berbagai unit bisnis di bidang teknologi, pendidikan,
+        pengembangan sumber daya manusia, serta kebutuhan
+        produk dan layanan digital.
+      </p>
 
-                </div>
-            </div>
+      <div class="hero-actions">
 
-            <div class="col-lg-6">
-                <div class="about-visual">
+        <a href="#business" class="btn btn-gold">
+          Jelajahi Unit Bisnis
+          <span>↗</span>
+        </a>
 
-                    <div class="visual-arch">
-                        <div class="arch-inner">
+        <a href="#about" class="btn btn-outline">
+          Tentang DHODO
+        </a>
 
-                            <img
-                                src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
-                                alt="Logo Dhodo Indonesia"
-                                class="about-logo">
+      </div>
 
-                            <span>DIGITAL DEVELOPMENT</span>
-                            <strong>DHODO INDONESIA</strong>
-                            <small>BUILD • MAINTAIN • SECURE • GROW</small>
+      <div class="hero-bottom">
+        <span class="hero-line"></span>
+        INNOVATION · DEVELOPMENT · GROWTH
+      </div>
 
-                        </div>
-                    </div>
-
-                    <div class="floating-card card-one">
-                        <i class="bi bi-code-slash"></i>
-                        <span>Web Development</span>
-                    </div>
-
-                    <div class="floating-card card-two">
-                        <i class="bi bi-shield-lock"></i>
-                        <span>Website Security</span>
-                    </div>
-
-                    <div class="floating-card card-three">
-                        <i class="bi bi-tools"></i>
-                        <span>Website Care</span>
-                    </div>
-
-                </div>
-            </div>
-        </div>
     </div>
+
+
+    <div class="hero-visual">
+
+      <div class="visual-orbit orbit-one"></div>
+      <div class="visual-orbit orbit-two"></div>
+
+      <div class="visual-center">
+
+        <img
+          src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+          alt="Logo resmi DHODO"
+          class="hero-logo-img"
+        >
+
+        <strong>DHODO</strong>
+        <small>HOLDING COMPANY</small>
+
+      </div>
+
+
+      <div class="floating-card floating-top">
+        <span class="mini-dot teal"></span>
+        <div>
+          <strong>Dhoqi Programmer</strong>
+          <small>Technology & Digital</small>
+        </div>
+      </div>
+
+
+      <div class="floating-card floating-left">
+        <span class="mini-dot green"></span>
+        <div>
+          <strong>Dofiri Al-Maduri</strong>
+          <small>Education & Development</small>
+        </div>
+      </div>
+
+
+      <div class="floating-card floating-right">
+        <span class="mini-dot red"></span>
+        <div>
+          <strong>Dhodo Indonesia</strong>
+          <small>Technology Products</small>
+        </div>
+      </div>
+
+
+      <div class="visual-caption">
+        <span>ESTABLISHED WITH PURPOSE</span>
+        <span>DHODO ©</span>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div class="hero-scroll">
+    SCROLL TO EXPLORE
+    <span></span>
+  </div>
+
 </section>
 
 
-<!-- RINGKASAN -->
+<!-- =====================================
+     ABOUT SECTION
+===================================== -->
 
-<section class="stats-section">
-    <div class="container">
-        <div class="row g-4">
+<section class="intro section-padding" id="about">
 
-            <div class="col-6 col-lg-3">
-                <div class="stat-item">
-                    <i class="bi bi-window-stack"></i>
-                    <strong>Development</strong>
-                    <span>Pembuatan Website</span>
-                </div>
-            </div>
+  <div class="container">
 
-            <div class="col-6 col-lg-3">
-                <div class="stat-item">
-                    <i class="bi bi-arrow-repeat"></i>
-                    <strong>Maintenance</strong>
-                    <span>Perawatan Berkala</span>
-                </div>
-            </div>
-
-            <div class="col-6 col-lg-3">
-                <div class="stat-item">
-                    <i class="bi bi-shield-check"></i>
-                    <strong>Security</strong>
-                    <span>Keamanan Website</span>
-                </div>
-            </div>
-
-            <div class="col-6 col-lg-3">
-                <div class="stat-item">
-                    <i class="bi bi-wrench-adjustable-circle"></i>
-                    <strong>Recovery</strong>
-                    <span>Penanganan Gangguan</span>
-                </div>
-            </div>
-
-        </div>
+    <div class="section-label">
+      <span>01</span>
+      <span>ABOUT DHODO</span>
     </div>
-</section>
 
 
-<!-- LAYANAN -->
+    <div class="intro-grid">
 
-<section class="section section-light" id="layanan">
-    <div class="container">
+      <div class="intro-heading">
 
-        <div class="section-heading">
-            <span class="section-label">LAYANAN KAMI</span>
-            <h2>Semua Kebutuhan Website, <span>Dalam Satu Solusi.</span></h2>
-            <div class="heading-line"></div>
-            <p>
-                Dari website pertama hingga pengelolaan website yang
-                sudah berjalan, kami membantu sesuai kebutuhan proyek Anda.
-            </p>
-        </div>
+        <p class="small-gold">WHO WE ARE</p>
 
-        <div class="row g-4">
+        <h2>
+          Membangun<br>
+          Masa Depan<br>
+          <span>Melalui Inovasi.</span>
+        </h2>
 
-            <div class="col-md-6 col-lg-4">
-                <article class="service-card featured">
-                    <div class="service-icon"><i class="bi bi-code-square"></i></div>
-                    <span class="service-number">01</span>
-                    <h3>Jasa Pembuatan Website</h3>
-                    <p>Website profesional, modern, responsif, dan disesuaikan dengan identitas bisnis atau institusi.</p>
-                    <ul>
-                        <li>Company profile</li>
-                        <li>Website bisnis dan UMKM</li>
-                        <li>Website personal dan portofolio</li>
-                        <li>Website organisasi dan institusi</li>
-                        <li>Website sekolah dan pendidikan</li>
-                        <li>Landing page promosi</li>
-                    </ul>
-                    <a class="service-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20membuat%20website." target="_blank" rel="noopener noreferrer">Konsultasikan Proyek <i class="bi bi-arrow-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="service-card">
-                    <div class="service-icon"><i class="bi bi-wordpress"></i></div>
-                    <span class="service-number">02</span>
-                    <h3>WordPress Development</h3>
-                    <p>Pembuatan, penyesuaian, dan pengembangan website berbasis WordPress.</p>
-                    <ul>
-                        <li>Instalasi dan konfigurasi</li>
-                        <li>Desain tema dan layout</li>
-                        <li>Redesign website lama</li>
-                        <li>Pengaturan plugin dan fitur</li>
-                        <li>WordPress multisite</li>
-                        <li>Optimasi tampilan mobile</li>
-                    </ul>
-                    <a class="service-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20konsultasi%20WordPress." target="_blank" rel="noopener noreferrer">Konsultasi WordPress <i class="bi bi-arrow-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="service-card">
-                    <div class="service-icon"><i class="bi bi-cart3"></i></div>
-                    <span class="service-number">03</span>
-                    <h3>Toko Online & E-Commerce</h3>
-                    <p>Bangun etalase digital untuk menampilkan produk dan mendukung aktivitas penjualan.</p>
-                    <ul>
-                        <li>Katalog produk</li>
-                        <li>Website toko online</li>
-                        <li>Integrasi WhatsApp</li>
-                        <li>Fitur pemesanan</li>
-                        <li>Keranjang belanja sesuai kebutuhan</li>
-                        <li>Pengelolaan konten produk</li>
-                    </ul>
-                    <a class="service-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20membuat%20toko%20online." target="_blank" rel="noopener noreferrer">Buat Toko Online <i class="bi bi-arrow-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="service-card">
-                    <div class="service-icon"><i class="bi bi-journal-richtext"></i></div>
-                    <span class="service-number">04</span>
-                    <h3>Jurnal Ilmiah & OJS</h3>
-                    <p>Solusi website jurnal untuk perguruan tinggi, pengelola jurnal, dan penerbit akademik.</p>
-                    <ul>
-                        <li>Instalasi dan setup OJS</li>
-                        <li>Konfigurasi jurnal</li>
-                        <li>Custom dan redesign tampilan</li>
-                        <li>Migrasi website dan database</li>
-                        <li>Perbaikan error OJS</li>
-                        <li>Maintenance jurnal</li>
-                    </ul>
-                    <a class="service-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20konsultasi%20jurnal%20OJS." target="_blank" rel="noopener noreferrer">Konsultasi Jurnal OJS <i class="bi bi-arrow-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="service-card">
-                    <div class="service-icon"><i class="bi bi-braces"></i></div>
-                    <span class="service-number">05</span>
-                    <h3>Custom Website & Sistem</h3>
-                    <p>Pengembangan fitur dan aplikasi web sesuai alur kerja dan kebutuhan operasional.</p>
-                    <ul>
-                        <li>HTML, CSS, dan JavaScript</li>
-                        <li>Pengembangan PHP</li>
-                        <li>Laravel dan aplikasi web</li>
-                        <li>Formulir dan sistem informasi</li>
-                        <li>Integrasi API sesuai kebutuhan</li>
-                        <li>Website statis dan GitHub Pages</li>
-                    </ul>
-                    <a class="service-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20konsultasi%20website%20custom." target="_blank" rel="noopener noreferrer">Diskusikan Kebutuhan <i class="bi bi-arrow-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="service-card">
-                    <div class="service-icon"><i class="bi bi-window"></i></div>
-                    <span class="service-number">06</span>
-                    <h3>Landing Page Profesional</h3>
-                    <p>Halaman promosi untuk memperkenalkan produk, membangun kepercayaan, dan mendorong tindakan.</p>
-                    <ul>
-                        <li>Landing page bisnis</li>
-                        <li>Halaman promosi produk</li>
-                        <li>Halaman layanan profesional</li>
-                        <li>Tombol WhatsApp dan email</li>
-                        <li>Desain responsif</li>
-                        <li>Publikasi melalui GitHub Pages</li>
-                    </ul>
-                    <a class="service-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20membuat%20landing%20page." target="_blank" rel="noopener noreferrer">Pesan Landing Page <i class="bi bi-arrow-right"></i></a>
-                </article>
-            </div>
-
-        </div>
-    </div>
-</section>
+      </div>
 
 
-<!-- MAINTENANCE & RECOVERY -->
+      <div class="intro-description">
 
-<section class="section maintenance-section" id="maintenance">
-    <div class="container">
-
-        <div class="section-heading heading-center light">
-            <span class="section-label">MAINTENANCE & RECOVERY</span>
-            <h2>Website Bermasalah? <span>Kami Bantu Menanganinya.</span></h2>
-            <div class="heading-line"></div>
-            <p>
-                Pemeriksaan, perbaikan, dan perawatan untuk membantu
-                menjaga website tetap berfungsi dengan baik.
-            </p>
-        </div>
-
-        <div class="row g-4">
-
-            <div class="col-md-6 col-lg-4">
-                <article class="maintenance-card">
-                    <div class="maintenance-icon"><i class="bi bi-gear-wide-connected"></i></div>
-                    <h3>Website Maintenance</h3>
-                    <p>Perawatan rutin agar website lebih terjaga dan mudah dikelola.</p>
-                    <ul>
-                        <li>Pemeriksaan website berkala</li>
-                        <li>Pembaruan CMS dan plugin yang kompatibel</li>
-                        <li>Pemeriksaan tautan dan fungsi</li>
-                        <li>Backup sesuai paket layanan</li>
-                        <li>Pemantauan error dan ketersediaan</li>
-                        <li>Perbaikan sesuai ruang lingkup</li>
-                    </ul>
-                    <a class="maintenance-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20membutuhkan%20maintenance%20website." target="_blank" rel="noopener noreferrer">Konsultasi Maintenance <i class="bi bi-arrow-up-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="maintenance-card">
-                    <div class="maintenance-icon"><i class="bi bi-arrow-counterclockwise"></i></div>
-                    <h3>Website Recovery</h3>
-                    <p>Penanganan website yang error, tidak dapat diakses, atau bermasalah setelah migrasi.</p>
-                    <ul>
-                        <li>Investigasi error 500 dan 502</li>
-                        <li>Penanganan masalah HTTP 404</li>
-                        <li>Diagnostik konfigurasi server</li>
-                        <li>Pemeriksaan DNS dan SSL</li>
-                        <li>Pemulihan setelah migrasi</li>
-                        <li>Pemeriksaan database dan file</li>
-                    </ul>
-                    <a class="maintenance-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20website%20saya%20bermasalah%20dan%20membutuhkan%20recovery." target="_blank" rel="noopener noreferrer">Konsultasi Recovery <i class="bi bi-arrow-up-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="maintenance-card">
-                    <div class="maintenance-icon"><i class="bi bi-shield-lock"></i></div>
-                    <h3>Malware Cleanup & Security</h3>
-                    <p>Pemeriksaan website yang diduga terinfeksi malware atau mengalami redirect mencurigakan.</p>
-                    <ul>
-                        <li>Identifikasi file mencurigakan</li>
-                        <li>Pemeriksaan redirect tidak wajar</li>
-                        <li>Pembersihan malware sesuai hasil audit</li>
-                        <li>Pemeriksaan akses administrator</li>
-                        <li>Penguatan konfigurasi keamanan</li>
-                        <li>Rekomendasi pencegahan infeksi ulang</li>
-                    </ul>
-                    <a class="maintenance-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20website%20saya%20diduga%20terkena%20malware." target="_blank" rel="noopener noreferrer">Konsultasi Keamanan <i class="bi bi-arrow-up-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="maintenance-card">
-                    <div class="maintenance-icon"><i class="bi bi-palette"></i></div>
-                    <h3>Redesign & Optimasi</h3>
-                    <p>Pembaruan tampilan agar website lebih modern dan nyaman digunakan.</p>
-                    <ul>
-                        <li>Redesign website lama</li>
-                        <li>Perbaikan tampilan mobile</li>
-                        <li>Penyesuaian identitas visual</li>
-                        <li>Perbaikan navigasi</li>
-                        <li>Optimasi aset dan performa</li>
-                    </ul>
-                    <a class="maintenance-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20redesign%20website." target="_blank" rel="noopener noreferrer">Konsultasi Redesign <i class="bi bi-arrow-up-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="maintenance-card">
-                    <div class="maintenance-icon"><i class="bi bi-hdd-network"></i></div>
-                    <h3>Migrasi & Hosting</h3>
-                    <p>Bantuan pemindahan website dan penyesuaian konfigurasi domain maupun server.</p>
-                    <ul>
-                        <li>Migrasi file dan database</li>
-                        <li>Penyesuaian konfigurasi domain</li>
-                        <li>Pemeriksaan DNS</li>
-                        <li>Konfigurasi SSL sesuai dukungan hosting</li>
-                        <li>Pengujian setelah migrasi</li>
-                    </ul>
-                    <a class="maintenance-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20membutuhkan%20bantuan%20migrasi%20website." target="_blank" rel="noopener noreferrer">Konsultasi Migrasi <i class="bi bi-arrow-up-right"></i></a>
-                </article>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <article class="maintenance-card">
-                    <div class="maintenance-icon"><i class="bi bi-cloud-arrow-up"></i></div>
-                    <h3>Backup & Pemulihan Data</h3>
-                    <p>Cadangan file dan database untuk membantu mengurangi risiko kehilangan data.</p>
-                    <ul>
-                        <li>Backup file website</li>
-                        <li>Backup database</li>
-                        <li>Verifikasi hasil backup</li>
-                        <li>Pemulihan dari cadangan tersedia</li>
-                        <li>Rekomendasi jadwal backup</li>
-                    </ul>
-                    <a class="maintenance-link" href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20konsultasi%20backup%20website." target="_blank" rel="noopener noreferrer">Konsultasi Backup <i class="bi bi-arrow-up-right"></i></a>
-                </article>
-            </div>
-
-        </div>
-
-        <p class="maintenance-note">
-            <i class="bi bi-info-circle"></i>
-            Penanganan recovery dan keamanan diawali dengan pemeriksaan.
-            Ruang lingkup, estimasi biaya, dan waktu pengerjaan dikonfirmasi
-            setelah evaluasi awal.
+        <p>
+          <strong>DHODO</strong> merupakan holding company
+          yang menaungi PT. Dhodo Web Developer dan
+          mengembangkan berbagai unit usaha dengan fokus
+          pada teknologi, pendidikan, pengembangan manusia,
+          serta kebutuhan produk digital.
         </p>
 
+        <p>
+          Melalui pendekatan kolaboratif dan inovatif,
+          DHODO berkomitmen menghadirkan layanan,
+          produk, dan program pengembangan yang
+          memberikan nilai tambah bagi masyarakat,
+          institusi, dan dunia usaha.
+        </p>
+
+        <p>
+          Kami percaya bahwa kemajuan tidak hanya
+          dibangun melalui teknologi, tetapi juga melalui
+          ilmu pengetahuan, kreativitas, dan kebermanfaatan.
+        </p>
+
+        <a href="#business" class="text-link">
+          Kenali unit bisnis kami <span>→</span>
+        </a>
+
+      </div>
+
     </div>
+
+
+    <div class="intro-divider"></div>
+
+
+    <div class="company-statement">
+
+      <div class="statement-mark">“</div>
+
+      <h3>
+        Growing Together.<br>
+        Creating Greater Impact.
+      </h3>
+
+      <p class="statement-caption">
+        DHODO · PT. DHODO WEB DEVELOPER
+      </p>
+
+    </div>
+
+  </div>
+
 </section>
 
 
-<!-- KEUNGGULAN -->
+<!-- =====================================
+     BUSINESS UNITS
+===================================== -->
 
-<section class="section section-light" id="keunggulan">
-    <div class="container">
+<section class="business section-padding" id="business">
 
-        <div class="section-heading">
-            <span class="section-label">MENGAPA DHODO INDONESIA?</span>
-            <h2>Bukan Sekadar Membuat Website, <span>Tetapi Membantu Anda Berkembang.</span></h2>
-            <div class="heading-line"></div>
-            <p>
-                Setiap proyek dimulai dengan memahami kebutuhan dan tujuan,
-                kemudian menentukan solusi yang sesuai.
-            </p>
-        </div>
+  <div class="container">
 
-        <div class="row g-4">
-
-            <div class="col-md-6 col-lg-3">
-                <div class="benefit-card">
-                    <div class="benefit-icon"><i class="bi bi-bullseye"></i></div>
-                    <h3>Sesuai Kebutuhan</h3>
-                    <p>Solusi disesuaikan dengan tujuan dan kebutuhan bisnis atau institusi Anda.</p>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="benefit-card">
-                    <div class="benefit-icon"><i class="bi bi-phone"></i></div>
-                    <h3>Responsif</h3>
-                    <p>Tampilan dirancang untuk berbagai ukuran layar, termasuk perangkat mobile.</p>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="benefit-card">
-                    <div class="benefit-icon"><i class="bi bi-chat-dots"></i></div>
-                    <h3>Komunikasi Jelas</h3>
-                    <p>Ruang lingkup, estimasi biaya, dan proses pengerjaan dibahas sebelum proyek dimulai.</p>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-3">
-                <div class="benefit-card">
-                    <div class="benefit-icon"><i class="bi bi-shield-check"></i></div>
-                    <h3>Perhatian pada Keamanan</h3>
-                    <p>Keamanan, backup, pembaruan, dan pemeliharaan menjadi bagian penting pengelolaan website.</p>
-                </div>
-            </div>
-
-        </div>
+    <div class="section-label">
+      <span>02</span>
+      <span>OUR BUSINESS UNITS</span>
     </div>
+
+
+    <div class="business-heading">
+
+      <div>
+        <p class="small-gold">OUR ECOSYSTEM</p>
+
+        <h2>
+          Three Units.<br>
+          <span>One Vision.</span>
+        </h2>
+      </div>
+
+      <p class="business-heading-text">
+        Tiga unit bisnis dengan bidang dan identitas
+        berbeda yang bergerak dalam satu ekosistem
+        pengembangan di bawah naungan DHODO.
+      </p>
+
+    </div>
+
+
+    <div class="business-grid">
+
+
+      <!-- DHOQI PROGRAMMER -->
+
+      <article class="business-card card-teal">
+
+        <div class="card-decoration"></div>
+
+        <div class="card-top">
+          <span class="card-number">01 / UNIT</span>
+          <span class="card-category">TECHNOLOGY</span>
+        </div>
+
+        <div class="business-logo logo-teal">
+          <span>D</span>
+        </div>
+
+        <p class="unit-label">DIGITAL TECHNOLOGY</p>
+
+        <h3>Dhoqi<br>Programmer</h3>
+
+        <p class="business-description">
+          Layanan pengembangan teknologi digital yang
+          berfokus pada jasa pembuatan website,
+          pengembangan aplikasi, recovery, maintenance,
+          dan pengelolaan sistem berbasis web.
+        </p>
+
+        <div class="service-tags">
+          <span>Web Development</span>
+          <span>Web Maintenance</span>
+          <span>Digital Solutions</span>
+        </div>
+
+        <a href="https://www.dhoqi.com" target="_blank" rel="noopener noreferrer" class="business-link">
+          <span>www.dhoqi.com</span>
+          <span class="link-arrow">↗</span>
+        </a>
+
+      </article>
+
+
+
+      <!-- DOFIRI AL-MADURI -->
+
+      <article class="business-card card-green">
+
+        <div class="card-decoration"></div>
+
+        <div class="card-top">
+          <span class="card-number">02 / UNIT</span>
+          <span class="card-category">EDUCATION</span>
+        </div>
+
+        <div class="business-logo logo-green">
+          <span>D</span>
+        </div>
+
+        <p class="unit-label">EDUCATION & DEVELOPMENT</p>
+
+        <h3>Dofiri<br>Al-Maduri</h3>
+
+        <p class="business-description">
+          Ruang pendidikan dan pengembangan yang meliputi
+          kursus, pelatihan, workshop, pengembangan
+          kompetensi, serta penguatan kapasitas
+          di bidang teknologi, digital, dan keilmuan lainnya.
+        </p>
+
+        <div class="service-tags">
+          <span>Education</span>
+          <span>Training</span>
+          <span>Development</span>
+        </div>
+
+        <a href="https://www.dofiri.net" target="_blank" rel="noopener noreferrer" class="business-link">
+          <span>www.dofiri.net</span>
+          <span class="link-arrow">↗</span>
+        </a>
+
+      </article>
+
+
+
+      <!-- DHODO INDONESIA -->
+
+      <article class="business-card card-red">
+
+        <div class="card-decoration"></div>
+
+        <div class="card-top">
+          <span class="card-number">03 / UNIT</span>
+          <span class="card-category">TECHNOLOGY PRODUCTS</span>
+        </div>
+
+        <div class="business-logo logo-red">
+          <span>D</span>
+        </div>
+
+        <p class="unit-label">PRODUCTS & DIGITAL NEEDS</p>
+
+        <h3>Dhodo<br>Indonesia</h3>
+
+        <p class="business-description">
+          Penyediaan berbagai kebutuhan teknologi,
+          perangkat komputer, laptop, perangkat IT,
+          serta produk digital seperti template website,
+          tema, dan kebutuhan teknologi lainnya.
+        </p>
+
+        <div class="service-tags">
+          <span>Computer</span>
+          <span>IT Products</span>
+          <span>Digital Products</span>
+        </div>
+
+        <a href="https://www.dhodo.id" target="_blank" rel="noopener noreferrer" class="business-link">
+          <span>www.dhodo.id</span>
+          <span class="link-arrow">↗</span>
+        </a>
+
+      </article>
+
+    </div>
+
+  </div>
+
 </section>
 
 
-<!-- KATEGORI KLIEN -->
+<!-- =====================================
+     ECOSYSTEM SECTION
+===================================== -->
 
-<section class="audience-section">
-    <div class="container">
+<section class="ecosystem section-padding" id="ecosystem">
 
-        <div class="section-heading heading-center light">
-            <span class="section-label">SIAPA YANG KAMI BANTU?</span>
-            <h2>Untuk Berbagai Kebutuhan <span>Bisnis dan Institusi.</span></h2>
-            <div class="heading-line"></div>
-        </div>
+  <div class="container">
 
-        <div class="audience-grid">
-            <div class="audience-item"><i class="bi bi-building"></i><span>Perusahaan</span></div>
-            <div class="audience-item"><i class="bi bi-shop"></i><span>UMKM & Bisnis</span></div>
-            <div class="audience-item"><i class="bi bi-mortarboard"></i><span>Sekolah & Kampus</span></div>
-            <div class="audience-item"><i class="bi bi-journal-richtext"></i><span>Pengelola Jurnal</span></div>
-            <div class="audience-item"><i class="bi bi-people"></i><span>Organisasi</span></div>
-            <div class="audience-item"><i class="bi bi-person-workspace"></i><span>Profesional</span></div>
-            <div class="audience-item"><i class="bi bi-bag-check"></i><span>Toko Online</span></div>
-            <div class="audience-item"><i class="bi bi-globe2"></i><span>Komunitas Digital</span></div>
-        </div>
+    <div class="section-label">
+      <span>03</span>
+      <span>BUSINESS ECOSYSTEM</span>
+    </div>
+
+
+    <div class="ecosystem-heading">
+
+      <p class="small-gold">ONE HOLDING COMPANY</p>
+
+      <h2>
+        One Holding.<br>
+        <span>Three Business Units.</span>
+      </h2>
+
+      <p>
+        DHODO mengintegrasikan tiga unit bisnis
+        dalam satu arah pengembangan dan visi
+        pertumbuhan jangka panjang.
+      </p>
 
     </div>
+
+
+    <div class="structure">
+
+
+      <!-- PARENT COMPANY -->
+
+      <div class="holding-node">
+
+        <img
+          src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+          alt="Logo DHODO"
+          class="holding-logo-img"
+        >
+
+        <div>
+          <strong>DHODO</strong>
+          <small>PT. DHODO WEB DEVELOPER</small>
+        </div>
+
+      </div>
+
+
+      <div class="structure-connector"></div>
+
+
+      <!-- BUSINESS BRANCHES -->
+
+      <div class="structure-branches">
+
+        <div class="structure-branch branch-teal">
+          <span class="branch-dot"></span>
+          <strong>Dhoqi Programmer</strong>
+          <small>Technology & Digital Services</small>
+        </div>
+
+
+        <div class="structure-branch branch-green">
+          <span class="branch-dot"></span>
+          <strong>Dofiri Al-Maduri</strong>
+          <small>Education & Development</small>
+        </div>
+
+
+        <div class="structure-branch branch-red">
+          <span class="branch-dot"></span>
+          <strong>Dhodo Indonesia</strong>
+          <small>Products & Digital Needs</small>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
 
 
-<!-- PROSES KERJA -->
+<!-- =====================================
+     VISION & MISSION
+===================================== -->
 
-<section class="section section-light" id="proses">
-    <div class="container">
+<section class="vision section-padding" id="vision">
 
-        <div class="section-heading">
-            <span class="section-label">ALUR KERJA</span>
-            <h2>Dari Konsultasi <span>Hingga Siap Digunakan.</span></h2>
-            <div class="heading-line"></div>
-            <p>Proses yang jelas membantu Anda memahami tahapan pengerjaan dan hasil yang dituju.</p>
-        </div>
+  <div class="container">
 
-        <div class="process-grid">
-
-            <div class="process-item">
-                <div class="process-number">01</div>
-                <div class="process-icon"><i class="bi bi-chat-square-text"></i></div>
-                <h3>Konsultasi</h3>
-                <p>Sampaikan kebutuhan, tujuan, dan kendala website melalui WhatsApp atau email.</p>
-            </div>
-
-            <div class="process-item">
-                <div class="process-number">02</div>
-                <div class="process-icon"><i class="bi bi-clipboard-check"></i></div>
-                <h3>Analisis & Penawaran</h3>
-                <p>Kami mengevaluasi kebutuhan, ruang lingkup, estimasi biaya, dan waktu pengerjaan.</p>
-            </div>
-
-            <div class="process-item">
-                <div class="process-number">03</div>
-                <div class="process-icon"><i class="bi bi-code-slash"></i></div>
-                <h3>Pengerjaan</h3>
-                <p>Website dibuat, dikembangkan, atau diperbaiki berdasarkan kesepakatan proyek.</p>
-            </div>
-
-            <div class="process-item">
-                <div class="process-number">04</div>
-                <div class="process-icon"><i class="bi bi-check2-circle"></i></div>
-                <h3>Pengujian & Serah Terima</h3>
-                <p>Hasil diperiksa sesuai ruang lingkup sebelum serah terima kepada klien.</p>
-            </div>
-
-        </div>
+    <div class="section-label">
+      <span>04</span>
+      <span>VISION & MISSION</span>
     </div>
+
+
+    <div class="vision-grid">
+
+
+      <div class="vision-intro">
+
+        <p class="small-gold">OUR DIRECTION</p>
+
+        <h2>
+          Purpose.<br>
+          Direction.<br>
+          <span>Impact.</span>
+        </h2>
+
+        <p>
+          Kami membangun perusahaan dengan orientasi
+          pertumbuhan, inovasi, dan kebermanfaatan
+          yang berkelanjutan.
+        </p>
+
+      </div>
+
+
+      <div class="vision-content">
+
+
+        <div class="vision-box">
+
+          <span class="vision-number">01 / OUR VISION</span>
+
+          <h3>Visi Perusahaan</h3>
+
+          <p>
+            Menjadi holding company yang adaptif,
+            inovatif, dan berdaya saing dalam
+            mengembangkan ekosistem bisnis di bidang
+            teknologi, pendidikan, dan kebutuhan digital
+            yang memberikan manfaat berkelanjutan.
+          </p>
+
+        </div>
+
+
+        <div class="vision-box">
+
+          <span class="vision-number">02 / OUR MISSION</span>
+
+          <h3>Misi Perusahaan</h3>
+
+          <ul>
+            <li>Mengembangkan unit bisnis yang profesional, inovatif, dan berorientasi pada kualitas.</li>
+
+            <li>Menghadirkan solusi teknologi yang relevan dengan kebutuhan masyarakat dan dunia usaha.</li>
+
+            <li>Mendorong pendidikan, pelatihan, serta pengembangan kompetensi sumber daya manusia.</li>
+
+            <li>Menyediakan produk dan layanan digital yang bermanfaat dan memiliki nilai tambah.</li>
+
+            <li>Membangun kolaborasi strategis untuk pertumbuhan perusahaan yang berkelanjutan.</li>
+          </ul>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
 
 
-<!-- CTA -->
+<!-- =====================================
+     WHY DHODO
+===================================== -->
 
-<section class="cta-section">
-    <div class="cta-pattern"></div>
+<section class="why section-padding">
 
-    <div class="container position-relative">
-        <div class="cta-box">
+  <div class="container">
 
-            <div class="cta-content">
-                <span class="section-label">WUJUDKAN SOLUSI DIGITAL ANDA</span>
-                <h2>Punya Ide Website? <span>Mari Kita Wujudkan.</span></h2>
-                <p>
-                    Ceritakan kebutuhan Anda kepada Dhodo Indonesia.
-                    Kami siap membantu mendiskusikan solusi, ruang lingkup,
-                    dan tahapan pengerjaan.
-                </p>
-
-                <div class="hero-buttons">
-                    <a class="btn btn-light-primary"
-                       href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20konsultasi%20proyek%20website."
-                       target="_blank" rel="noopener noreferrer">
-                        <i class="bi bi-whatsapp"></i> Hubungi Admin WhatsApp
-                    </a>
-                    <a href="#kontak" class="btn btn-outline-light">Informasi Kontak</a>
-                </div>
-            </div>
-
-            <div class="cta-decoration">
-                <img
-                    src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
-                    alt="Logo Dhodo Indonesia">
-                <span>DHODO</span>
-                <small>DIGITAL SOLUTIONS</small>
-            </div>
-
-        </div>
+    <div class="section-label">
+      <span>05</span>
+      <span>OUR VALUES</span>
     </div>
+
+
+    <div class="why-heading">
+
+      <p class="small-gold">WHAT WE BELIEVE</p>
+
+      <h2>
+        Values That<br>
+        <span>Move Us Forward.</span>
+      </h2>
+
+    </div>
+
+
+    <div class="why-grid">
+
+
+      <div class="why-item">
+        <span class="why-icon">01</span>
+        <h3>Innovation</h3>
+        <p>
+          Mengembangkan ide dan solusi baru
+          untuk menjawab tantangan masa depan.
+        </p>
+      </div>
+
+
+      <div class="why-item">
+        <span class="why-icon">02</span>
+        <h3>Integrity</h3>
+        <p>
+          Menjunjung tinggi kejujuran,
+          tanggung jawab, dan profesionalitas.
+        </p>
+      </div>
+
+
+      <div class="why-item">
+        <span class="why-icon">03</span>
+        <h3>Collaboration</h3>
+        <p>
+          Membangun sinergi dan kemitraan
+          untuk mencapai tujuan bersama.
+        </p>
+      </div>
+
+
+      <div class="why-item">
+        <span class="why-icon">04</span>
+        <h3>Impact</h3>
+        <p>
+          Menghadirkan karya dan layanan
+          yang memberikan manfaat nyata.
+        </p>
+      </div>
+
+
+    </div>
+
+  </div>
+
 </section>
 
 
-<!-- KONTAK -->
+<!-- =====================================
+     CONTACT SECTION
+===================================== -->
 
-<section class="section section-light contact-section" id="kontak">
-    <div class="container">
+<section class="contact-section" id="contact">
 
-        <div class="section-heading heading-center">
-            <span class="section-label">HUBUNGI KAMI</span>
-            <h2>Mari Mulai <span>Proyek Digital Anda.</span></h2>
-            <div class="heading-line"></div>
-            <p>
-                Hubungi kami untuk konsultasi pembuatan website,
-                maintenance, recovery, dan kebutuhan digital lainnya.
-            </p>
-        </div>
+  <div class="container">
 
-        <div class="row g-4 justify-content-center">
+    <div class="contact-box">
 
-            <div class="col-md-6 col-lg-5">
-                <a class="contact-card"
-                   href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20konsultasi."
-                   target="_blank" rel="noopener noreferrer">
+      <div class="contact-decoration"></div>
 
-                    <div class="contact-icon whatsapp-icon">
-                        <i class="bi bi-whatsapp"></i>
-                    </div>
+      <div class="contact-content">
 
-                    <div class="contact-info">
-                        <span>WHATSAPP ADMIN</span>
-                        <strong>+62 851-4338-8325</strong>
-                        <small>Klik untuk memulai percakapan</small>
-                    </div>
+        <p class="small-gold">LET'S BUILD THE FUTURE</p>
 
-                    <i class="bi bi-arrow-up-right contact-arrow"></i>
-                </a>
-            </div>
+        <h2>
+          Let's Create<br>
+          <span>Something Greater.</span>
+        </h2>
 
-            <div class="col-md-6 col-lg-5">
-                <a class="contact-card"
-                   href="mailto:dhodoindonesia@gmail.com?subject=Konsultasi%20Dhodo%20Indonesia">
+        <p>
+          Mari berkolaborasi dan tumbuh bersama
+          melalui inovasi, teknologi, pendidikan,
+          dan pengembangan bisnis.
+        </p>
 
-                    <div class="contact-icon email-icon">
-                        <i class="bi bi-envelope"></i>
-                    </div>
+        <a href="mailto:info@dhodo.co.id" class="btn btn-gold">
+          Hubungi DHODO
+          <span>↗</span>
+        </a>
 
-                    <div class="contact-info">
-                        <span>EMAIL RESMI</span>
-                        <strong>dhodoindonesia@gmail.com</strong>
-                        <small>Kirim kebutuhan proyek melalui email</small>
-                    </div>
+      </div>
 
-                    <i class="bi bi-arrow-up-right contact-arrow"></i>
-                </a>
-            </div>
+      <div class="contact-mark">D</div>
 
-        </div>
     </div>
+
+  </div>
+
 </section>
 
+</main>
 
-<!-- FOOTER -->
 
-<footer class="site-footer">
-    <div class="container">
+<!-- =====================================
+     FOOTER
+===================================== -->
 
-        <div class="row g-5 footer-main">
+<footer class="footer">
 
-            <div class="col-lg-5">
-                <a href="#home" class="footer-brand">
-                    <img
-                        src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
-                        alt="Logo Dhodo Indonesia"
-                        class="brand-logo">
+  <div class="container">
 
-                    <span class="brand-text">
-                        <strong>DHODO INDONESIA</strong>
-                        <small>Website & Digital Solutions</small>
-                    </span>
-                </a>
 
-                <p class="footer-description">
-                    Mitra pengembangan website dan solusi digital
-                    untuk bisnis, lembaga pendidikan, organisasi,
-                    serta berbagai kebutuhan profesional.
-                </p>
+    <div class="footer-main">
 
-                <p class="footer-tagline">
-                    Bangun Digitalnya. Kembangkan Bisnisnya.
-                </p>
-            </div>
 
-            <div class="col-6 col-lg-2">
-                <h3 class="footer-title">Navigasi</h3>
-                <ul class="footer-links">
-                    <li><a href="#home">Beranda</a></li>
-                    <li><a href="#tentang">Tentang Kami</a></li>
-                    <li><a href="#layanan">Layanan</a></li>
-                    <li><a href="#keunggulan">Keunggulan</a></li>
-                    <li><a href="#proses">Proses Kerja</a></li>
-                </ul>
-            </div>
+      <!-- BRAND -->
 
-            <div class="col-6 col-lg-2">
-                <h3 class="footer-title">Layanan</h3>
-                <ul class="footer-links">
-                    <li><a href="#layanan">Pembuatan Website</a></li>
-                    <li><a href="#layanan">WordPress</a></li>
-                    <li><a href="#layanan">Jurnal OJS</a></li>
-                    <li><a href="#maintenance">Maintenance</a></li>
-                    <li><a href="#maintenance">Recovery</a></li>
-                    <li><a href="#maintenance">Keamanan Website</a></li>
-                </ul>
-            </div>
+      <div class="footer-brand">
 
-            <div class="col-lg-3">
-                <h3 class="footer-title">Hubungi Kami</h3>
+        <a href="#home" class="brand">
 
-                <a class="footer-contact"
-                   href="https://wa.me/6285143388325"
-                   target="_blank" rel="noopener noreferrer">
-                    <i class="bi bi-whatsapp"></i>
-                    <span>+62 851-4338-8325</span>
-                </a>
+          <img
+            src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+            alt="Logo DHODO"
+            class="brand-logo-img"
+          >
 
-                <a class="footer-contact" href="mailto:dhodoindonesia@gmail.com">
-                    <i class="bi bi-envelope"></i>
-                    <span>dhodoindonesia@gmail.com</span>
-                </a>
+          <span class="brand-text">
+            <strong>DHODO</strong>
+            <small>PT. DHODO WEB DEVELOPER</small>
+          </span>
 
-                <a href="#kontak" class="footer-cta">
-                    Konsultasi Proyek <i class="bi bi-arrow-right"></i>
-                </a>
-            </div>
+        </a>
 
-        </div>
+        <p>
+          Holding company yang menaungi berbagai
+          unit bisnis di bidang teknologi,
+          pendidikan, pengembangan, dan kebutuhan digital.
+        </p>
 
-        <div class="footer-bottom">
-            <p>&copy; <span id="currentYear">2026</span> Dhodo Indonesia. Hak cipta dilindungi.</p>
-            <a href="#home">Kembali ke atas <i class="bi bi-arrow-up"></i></a>
-        </div>
+      </div>
+
+
+      <!-- NAVIGATION -->
+
+      <div class="footer-column">
+
+        <h4>NAVIGATION</h4>
+
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#business">Unit Bisnis</a>
+        <a href="#ecosystem">Ekosistem</a>
+        <a href="#vision">Visi & Misi</a>
+
+      </div>
+
+
+      <!-- BUSINESS -->
+
+      <div class="footer-column">
+
+        <h4>BUSINESS UNITS</h4>
+
+        <a href="https://www.dhoqi.com" target="_blank" rel="noopener noreferrer">
+          Dhoqi Programmer
+        </a>
+
+        <a href="https://www.dofiri.net" target="_blank" rel="noopener noreferrer">
+          Dofiri Al-Maduri
+        </a>
+
+        <a href="https://www.dhodo.id" target="_blank" rel="noopener noreferrer">
+          Dhodo Indonesia
+        </a>
+
+      </div>
+
+
+      <!-- CONTACT -->
+
+      <div class="footer-column">
+
+        <h4>CONTACT</h4>
+
+        <a href="https://dhodo.co.id">
+          www.dhodo.co.id
+        </a>
+
+        <a href="mailto:info@dhodo.co.id">
+          info@dhodo.co.id
+        </a>
+
+      </div>
+
 
     </div>
+
+
+    <div class="footer-bottom">
+
+      <p>
+        © <span id="copyright-year">2026</span>
+        DHODO. PT. Dhodo Web Developer.
+        All Rights Reserved.
+      </p>
+
+      <span>INNOVATION · INTEGRITY · IMPACT</span>
+
+    </div>
+
+  </div>
+
 </footer>
 
 
-<!-- FLOATING WHATSAPP -->
-
-<a href="https://wa.me/6285143388325?text=Halo%20Dhodo%20Indonesia%2C%20saya%20ingin%20konsultasi."
-   class="floating-whatsapp"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Hubungi Dhodo Indonesia melalui WhatsApp">
-    <i class="bi bi-whatsapp"></i>
-    <span>Konsultasi</span>
-</a>
-
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- =====================================
+     SIMPLE ANIMATION SCRIPT
+     OPTIONAL: SCROLL REVEAL & YEAR
+===================================== -->
 
 <script>
-    document.getElementById("currentYear").textContent =
-        new Date().getFullYear();
+document.addEventListener("DOMContentLoaded", function () {
 
-    // Tutup menu mobile setelah tautan navigasi diklik.
-    document.querySelectorAll("#navbarNav .nav-link").forEach(function (link) {
-        link.addEventListener("click", function () {
-            const menu = document.getElementById("navbarNav");
+  const elements = document.querySelectorAll(
+    ".intro-heading, .intro-description, .business-card, .ecosystem-heading, .structure, .vision-box, .why-item, .contact-box"
+  );
 
-            if (menu.classList.contains("show")) {
-                bootstrap.Collapse.getOrCreateInstance(menu).hide();
-            }
-        });
+  if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver((entries) => {
+
+      entries.forEach((entry) => {
+
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+
+      });
+
+    }, {
+      threshold: 0.12
     });
+
+    elements.forEach((element) => {
+      element.classList.add("reveal");
+      observer.observe(element);
+    });
+
+  } else {
+    elements.forEach((element) => {
+      element.classList.add("is-visible");
+    });
+  }
+
+
+  // CLOSE MOBILE MENU AFTER CLICK
+
+  const menu = document.querySelector("#nav-toggle");
+
+  document.querySelectorAll(".nav-menu a").forEach((link) => {
+
+    link.addEventListener("click", function () {
+      menu.checked = false;
+    });
+
+  });
+
+
+  // AUTOMATIC COPYRIGHT YEAR
+
+  const year = document.querySelector("#copyright-year");
+
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
+
+});
 </script>
 
 </body>
