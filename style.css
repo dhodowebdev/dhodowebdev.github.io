@@ -1,26 +1,19 @@
 
-/* =====================================================
+/* ==================================================
    DHODO CORPORATE WEBSITE
    PT. DHODO WEB DEVELOPER
-   Main Color: Black / Gold / White
-===================================================== */
-
-
-/* ================= ROOT ================= */
+   BLACK - GOLD - WHITE
+================================================== */
 
 :root {
   --black: #101010;
   --black2: #171717;
   --black3: #222222;
-
   --gold: #d6ae45;
   --gold-light: #f3d98e;
-
   --white: #ffffff;
   --offwhite: #f7f7f5;
-
   --gray: #777777;
-  --gray-light: #e8e8e5;
 
   --teal: #087f83;
   --green: #138c36;
@@ -34,7 +27,7 @@
 }
 
 
-/* ================= RESET ================= */
+/* RESET */
 
 * {
   margin: 0;
@@ -55,10 +48,6 @@ body {
   line-height: 1.7;
 }
 
-body, button, input {
-  font-family: var(--font);
-}
-
 a {
   text-decoration: none;
   color: inherit;
@@ -67,11 +56,6 @@ a {
 img {
   max-width: 100%;
   display: block;
-}
-
-button,
-label {
-  -webkit-tap-highlight-color: transparent;
 }
 
 .container {
@@ -84,14 +68,14 @@ label {
 }
 
 
-/* ================= HEADER ================= */
+/* HEADER */
 
 .site-header {
   position: sticky;
   top: 0;
   z-index: 1000;
   width: 100%;
-  background: rgba(16,16,16,.96);
+  background: rgba(16,16,16,.97);
   backdrop-filter: blur(18px);
   border-bottom: 1px solid rgba(255,255,255,.08);
 }
@@ -112,20 +96,19 @@ label {
   flex-shrink: 0;
 }
 
-.brand-logo-img {
+.brand-logo {
   width: 46px;
   height: 46px;
   object-fit: contain;
   background: white;
   border-radius: 9px;
   padding: 3px;
-  flex-shrink: 0;
   transition: var(--transition);
 }
 
-.brand:hover .brand-logo-img {
-  transform: scale(1.08);
-  box-shadow: 0 0 20px rgba(214,174,69,.4);
+.brand:hover .brand-logo {
+  transform: scale(1.07);
+  box-shadow: 0 0 20px rgba(214,174,69,.35);
 }
 
 .brand-text {
@@ -149,7 +132,11 @@ label {
 }
 
 
-/* ================= NAVIGATION ================= */
+/* NAVIGATION */
+
+#nav-toggle {
+  display: none;
+}
 
 .nav-menu {
   display: flex;
@@ -185,10 +172,11 @@ label {
 }
 
 .nav-menu .nav-contact {
-  padding: 12px 18px;
+  padding: 12px 19px;
   border: 1px solid rgba(214,174,69,.7);
   border-radius: 5px;
   color: var(--gold);
+  transition: var(--transition);
 }
 
 .nav-menu .nav-contact:hover {
@@ -196,20 +184,12 @@ label {
   color: var(--black);
 }
 
-.nav-contact span {
-  margin-left: 7px;
-}
-
-.nav-toggle {
-  display: none;
-}
-
 .menu-toggle {
   display: none;
 }
 
 
-/* ================= HERO ================= */
+/* HERO */
 
 .hero {
   position: relative;
@@ -225,11 +205,9 @@ label {
   position: absolute;
   inset: 0;
   opacity: .15;
-
   background-image:
     linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
     linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
-
   background-size: 65px 65px;
   mask-image: linear-gradient(to right,black,transparent 90%);
 }
@@ -240,13 +218,7 @@ label {
   height: 650px;
   right: -120px;
   top: 0;
-
-  background: radial-gradient(
-    circle,
-    rgba(214,174,69,.17),
-    transparent 70%
-  );
-
+  background: radial-gradient(circle,rgba(214,174,69,.17),transparent 70%);
   pointer-events: none;
 }
 
@@ -287,7 +259,7 @@ label {
 
 .hero h1 {
   font-family: var(--heading);
-  font-size: clamp(52px, 6.3vw, 84px);
+  font-size: clamp(52px,6.3vw,84px);
   line-height: 1.12;
   font-weight: 800;
   letter-spacing: -4px;
@@ -318,7 +290,6 @@ label {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 16px;
   padding: 0 24px;
   border-radius: 6px;
   font-size: 12px;
@@ -367,7 +338,7 @@ label {
 }
 
 
-/* ================= HERO VISUAL ================= */
+/* HERO VISUAL */
 
 .hero-visual {
   min-height: 520px;
@@ -401,21 +372,16 @@ label {
   border: 1px solid rgba(214,174,69,.65);
   background: linear-gradient(145deg,#292929,#111111);
   border-radius: 50%;
-
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-
-  box-shadow:
-    0 0 70px rgba(214,174,69,.12),
-    inset 0 0 40px rgba(255,255,255,.03);
-
+  box-shadow: 0 0 70px rgba(214,174,69,.12),inset 0 0 40px rgba(255,255,255,.03);
   z-index: 2;
   animation: floating 5s ease-in-out infinite;
 }
 
-.hero-logo-img {
+.hero-logo {
   width: 100px;
   height: 100px;
   object-fit: contain;
@@ -423,12 +389,11 @@ label {
   padding: 6px;
   border-radius: 16px;
   margin-bottom: 12px;
-  box-shadow: 0 8px 30px rgba(214,174,69,.2);
   transition: var(--transition);
 }
 
-.visual-center:hover .hero-logo-img {
-  transform: scale(1.08) rotate(-3deg);
+.visual-center:hover .hero-logo {
+  transform: scale(1.08);
 }
 
 .visual-center strong {
@@ -460,7 +425,7 @@ label {
 
 .floating-card:hover {
   border-color: var(--gold);
-  transform: translateY(-7px) scale(1.04);
+  transform: translateY(-7px);
 }
 
 .floating-card strong {
@@ -549,7 +514,7 @@ label {
 }
 
 
-/* ================= SECTION LABEL ================= */
+/* SECTION LABEL */
 
 .section-label {
   display: flex;
@@ -582,7 +547,7 @@ label {
 }
 
 
-/* ================= INTRO ================= */
+/* ABOUT */
 
 .intro {
   background: var(--offwhite);
@@ -629,17 +594,18 @@ label {
 .text-link {
   display: inline-flex;
   align-items: center;
-  gap: 15px;
   color: #94701d;
   font-weight: 800;
   font-size: 13px;
   margin-top: 12px;
+  border-bottom: 1px solid #94701d;
+  padding-bottom: 5px;
   transition: var(--transition);
 }
 
 .text-link:hover {
-  gap: 22px;
   color: var(--black);
+  border-color: var(--black);
 }
 
 .intro-divider {
@@ -650,7 +616,6 @@ label {
 
 .company-statement {
   text-align: center;
-  padding-bottom: 5px;
 }
 
 .statement-mark {
@@ -676,7 +641,7 @@ label {
 }
 
 
-/* ================= BUSINESS ================= */
+/* BUSINESS */
 
 .business {
   background: white;
@@ -711,33 +676,19 @@ label {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  min-height: 575px;
+  min-height: 590px;
   padding: 30px;
-
   border-radius: 15px;
   overflow: hidden;
   border: 1px solid #e8e8e8;
-
   background: white;
   box-shadow: 0 10px 35px rgba(0,0,0,.045);
-
-  transition:
-    transform .4s ease,
-    box-shadow .4s ease,
-    border-color .4s ease;
+  transition: transform .4s ease,box-shadow .4s ease,border-color .4s ease;
 }
 
-.card-teal {
-  --unit: var(--teal);
-}
-
-.card-green {
-  --unit: var(--green);
-}
-
-.card-red {
-  --unit: var(--red);
-}
+.card-teal { --unit: #087f83; }
+.card-green { --unit: #138c36; }
+.card-red { --unit: #d71920; }
 
 .business-card:hover {
   transform: translateY(-12px);
@@ -767,40 +718,42 @@ label {
   text-align: right;
 }
 
+
+/* LOGO KETIGA LAYANAN */
+
 .business-logo {
-  width: 75px;
-  height: 75px;
+  width: 80px;
+  height: 80px;
   margin: 35px 0 25px;
+  padding: 6px;
+  border: 3px solid var(--unit);
   border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--unit);
-  color: white;
-  box-shadow: 0 10px 25px rgba(0,0,0,.12);
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 8px 25px color-mix(in srgb,var(--unit) 22%,transparent);
   transition: var(--transition);
 }
 
+.service-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+  transition: transform .4s ease;
+}
+
 .business-card:hover .business-logo {
-  transform: rotate(-12deg) scale(1.08);
+  transform: translateY(-5px) scale(1.06);
+  box-shadow: 0 12px 30px color-mix(in srgb,var(--unit) 35%,transparent);
 }
 
-.logo-teal {
-  background: var(--teal);
-}
-
-.logo-green {
-  background: var(--green);
-}
-
-.logo-red {
-  background: var(--red);
-}
-
-.business-logo span {
-  font-family: var(--heading);
-  font-size: 45px;
-  font-weight: 800;
-  line-height: 1;
+.business-card:hover .service-logo {
+  transform: scale(1.06);
 }
 
 .unit-label {
@@ -849,53 +802,56 @@ label {
   color: var(--unit);
 }
 
-.business-link {
-  position: relative;
-  z-index: 2;
+
+/* TOMBOL WEBSITE ELEGAN */
+
+.card-footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: auto;
-  padding-top: 25px;
-  color: var(--unit);
-  font-size: 12px;
-  font-weight: 800;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  padding-top: 23px;
+  border-top: 1px solid #ededed;
 }
 
-.link-arrow {
-  width: 35px;
-  height: 35px;
-  display: grid;
-  place-items: center;
+.website-label {
+  color: #888;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.service-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 17px;
   border: 1px solid var(--unit);
-  border-radius: 50%;
-  transition: var(--transition);
+  border-radius: 5px;
+  color: var(--unit);
+  background: transparent;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .2px;
+  white-space: nowrap;
+  transition: all .3s ease;
 }
 
-.business-link:hover .link-arrow {
-  color: white;
+.service-button:hover {
   background: var(--unit);
-  transform: rotate(45deg);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px color-mix(in srgb,var(--unit) 22%,transparent);
 }
 
-.card-decoration {
-  position: absolute;
-  width: 170px;
-  height: 170px;
-  right: -100px;
-  top: 160px;
-  border: 1px solid color-mix(in srgb,var(--unit) 20%,transparent);
-  border-radius: 50%;
-  pointer-events: none;
-  transition: .6s ease;
-}
-
-.business-card:hover .card-decoration {
-  transform: scale(1.8);
+.service-button:active {
+  transform: translateY(0);
 }
 
 
-/* ================= ECOSYSTEM ================= */
+/* ECOSYSTEM */
 
 .ecosystem {
   background: var(--black);
@@ -914,10 +870,6 @@ label {
   left: 50%;
   transform: translateX(-50%);
   pointer-events: none;
-}
-
-.ecosystem .section-label {
-  position: relative;
 }
 
 .ecosystem-heading {
@@ -968,7 +920,7 @@ label {
   box-shadow: 0 15px 45px rgba(214,174,69,.2);
 }
 
-.holding-logo-img {
+.holding-logo {
   width: 52px;
   height: 52px;
   object-fit: contain;
@@ -1018,7 +970,6 @@ label {
 
 .structure-branch {
   --unit: var(--teal);
-
   position: relative;
   padding: 30px 15px;
   text-align: center;
@@ -1029,17 +980,9 @@ label {
   transition: var(--transition);
 }
 
-.branch-teal {
-  --unit: var(--teal);
-}
-
-.branch-green {
-  --unit: var(--green);
-}
-
-.branch-red {
-  --unit: var(--red);
-}
+.branch-teal { --unit: var(--teal); }
+.branch-green { --unit: var(--green); }
+.branch-red { --unit: var(--red); }
 
 .structure-branch::before {
   content: "";
@@ -1078,7 +1021,7 @@ label {
 }
 
 
-/* ================= VISION & MISSION ================= */
+/* VISION MISSION */
 
 .vision {
   background: var(--offwhite);
@@ -1153,7 +1096,7 @@ label {
 }
 
 
-/* ================= WHY DHODO ================= */
+/* VALUES */
 
 .why {
   background: white;
@@ -1212,7 +1155,7 @@ label {
 }
 
 
-/* ================= CONTACT ================= */
+/* CONTACT */
 
 .contact-section {
   padding: 30px 0 110px;
@@ -1256,16 +1199,18 @@ label {
   margin: 20px 0 30px;
 }
 
-.contact-mark {
+.contact-logo {
   position: absolute;
-  right: 65px;
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+  padding: 15px;
+  border-radius: 30px;
+  right: 80px;
   top: 50%;
   transform: translateY(-50%);
-  font-family: var(--heading);
-  font-size: 350px;
-  font-weight: 800;
-  color: rgba(214,174,69,.08);
-  line-height: 1;
+  opacity: .10;
+  filter: grayscale(1);
   pointer-events: none;
 }
 
@@ -1281,7 +1226,7 @@ label {
 }
 
 
-/* ================= FOOTER ================= */
+/* FOOTER */
 
 .footer {
   background: #101010;
@@ -1346,12 +1291,12 @@ label {
 }
 
 
-/* ================= SCROLL REVEAL ================= */
+/* SCROLL ANIMATION */
 
 .reveal {
   opacity: 0;
   transform: translateY(35px);
-  transition: opacity .8s ease, transform .8s ease;
+  transition: opacity .8s ease,transform .8s ease;
 }
 
 .reveal.is-visible {
@@ -1360,14 +1305,13 @@ label {
 }
 
 
-/* ================= ANIMATIONS ================= */
+/* KEYFRAMES */
 
 @keyframes fadeUp {
   from {
     opacity: 0;
     transform: translateY(35px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
@@ -1375,30 +1319,19 @@ label {
 }
 
 @keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 @keyframes floating {
-  0%,100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-12px);
-  }
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
 }
 
 @keyframes pulse {
   0%,100% {
     box-shadow: 0 0 0 0 rgba(214,174,69,.4);
   }
-
   50% {
     box-shadow: 0 0 0 9px rgba(214,174,69,0);
   }
@@ -1410,13 +1343,11 @@ label {
     transform-origin: top;
     opacity: .3;
   }
-
   50% {
     transform: scaleY(1);
     transform-origin: top;
     opacity: 1;
   }
-
   100% {
     transform: scaleY(.3);
     transform-origin: bottom;
@@ -1425,7 +1356,7 @@ label {
 }
 
 
-/* ================= TABLET ================= */
+/* TABLET */
 
 @media (max-width: 1024px) {
 
@@ -1483,7 +1414,7 @@ label {
 }
 
 
-/* ================= MOBILE ================= */
+/* MOBILE */
 
 @media (max-width: 768px) {
 
@@ -1499,14 +1430,13 @@ label {
     padding: 80px 0;
   }
 
-
-  /* HEADER */
+  /* NAVBAR */
 
   .navbar {
     height: 75px;
   }
 
-  .brand-logo-img {
+  .brand-logo {
     width: 39px;
     height: 39px;
   }
@@ -1544,18 +1474,35 @@ label {
     top: 75px;
     left: 0;
     width: 100%;
-    padding: 25px 25px 30px;
+    padding: 25px;
     display: flex;
     flex-direction: column;
     align-items: stretch;
     gap: 22px;
     background: #151515;
     border-top: 1px solid rgba(255,255,255,.1);
-
     opacity: 0;
     visibility: hidden;
     transform: translateY(-10px);
     transition: var(--transition);
+  }
+
+  #nav-toggle:checked ~ .nav-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  #nav-toggle:checked ~ .menu-toggle span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  #nav-toggle:checked ~ .menu-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  #nav-toggle:checked ~ .menu-toggle span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
   }
 
   .nav-menu a {
@@ -1565,24 +1512,6 @@ label {
 
   .nav-menu .nav-contact {
     text-align: center;
-  }
-
-  .nav-toggle:checked ~ .nav-menu {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
-
-  .nav-toggle:checked ~ .menu-toggle span:nth-child(1) {
-    transform: translateY(8px) rotate(45deg);
-  }
-
-  .nav-toggle:checked ~ .menu-toggle span:nth-child(2) {
-    opacity: 0;
-  }
-
-  .nav-toggle:checked ~ .menu-toggle span:nth-child(3) {
-    transform: translateY(-8px) rotate(-45deg);
   }
 
 
@@ -1633,7 +1562,7 @@ label {
     height: 205px;
   }
 
-  .hero-logo-img {
+  .hero-logo {
     width: 78px;
     height: 78px;
   }
@@ -1658,7 +1587,7 @@ label {
   }
 
 
-  /* INTRO */
+  /* ABOUT */
 
   .section-label {
     margin-bottom: 40px;
@@ -1709,8 +1638,12 @@ label {
     font-size: 28px;
   }
 
-  .business-link {
-    margin-top: 30px;
+  .card-footer {
+    align-items: center;
+  }
+
+  .service-button {
+    min-height: 42px;
   }
 
 
@@ -1759,7 +1692,7 @@ label {
   }
 
 
-  /* WHY */
+  /* VALUES */
 
   .why-grid {
     grid-template-columns: 1fr 1fr;
@@ -1790,9 +1723,10 @@ label {
     font-size: 37px;
   }
 
-  .contact-mark {
-    font-size: 250px;
-    right: -10px;
+  .contact-logo {
+    width: 190px;
+    height: 190px;
+    right: -30px;
   }
 
   .contact-decoration {
@@ -1826,7 +1760,7 @@ label {
 }
 
 
-/* ================= SMALL MOBILE ================= */
+/* SMALL MOBILE */
 
 @media (max-width: 420px) {
 
@@ -1877,10 +1811,19 @@ label {
     font-size: 8px;
   }
 
+  .card-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .service-button {
+    width: 100%;
+  }
+
 }
 
 
-/* ================= ACCESSIBILITY ================= */
+/* ACCESSIBILITY */
 
 a:focus-visible,
 label:focus-visible {
@@ -1889,7 +1832,6 @@ label:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   *,
   *::before,
   *::after {
@@ -1898,5 +1840,4 @@ label:focus-visible {
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
   }
-
 }
