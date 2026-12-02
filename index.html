@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="DHODO - PT. Dhodo Web Developer. Ekosistem teknologi, bisnis digital, pendidikan, dan pengembangan.">
+  <meta name="theme-color" content="#07131D">
+  <meta name="description" content="DHODO - PT. Dhodo Web Developer. Ekosistem teknologi, bisnis, pendidikan, dan pengembangan.">
   <title>DHODO | PT. Dhodo Web Developer</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,18 +14,39 @@
 
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- NAVBAR -->
+  <!-- BACKGROUND ATMOSPHERE -->
+  <div class="sky-background" aria-hidden="true">
+    <div class="stars stars-one"></div>
+    <div class="stars stars-two"></div>
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="aurora aurora-three"></div>
+    <div class="sky-noise"></div>
+  </div>
+
+  <!-- HEADER -->
   <header class="navbar" id="top">
     <div class="container nav-container">
-      <a href="#top" class="brand">
-        <span class="brand-mark">D</span>
-        <span class="brand-name">DHODO<span>.</span></span>
+
+      <a href="#top" class="brand" aria-label="DHODO Beranda">
+        <img
+          src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+          alt="Logo DHODO"
+          class="brand-logo"
+        >
+        <span class="brand-text">
+          <strong>DHODO</strong>
+          <small>PT. Dhodo Web Developer</small>
+        </span>
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
-        <span></span><span></span><span></span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
       <nav class="nav-menu" id="navMenu">
@@ -33,55 +55,56 @@
         <a href="#unit">Unit Usaha</a>
         <a href="#ekosistem">Ekosistem</a>
         <a href="#visi">Visi & Misi</a>
-        <a href="#kontak" class="nav-contact">Hubungi Kami</a>
+        <a href="#kontak" class="nav-contact">Hubungi Kami <span>↗</span></a>
       </nav>
+
     </div>
   </header>
 
   <main>
 
     <!-- HERO -->
-    <section class="hero">
-      <div class="hero-glow glow-one"></div>
-      <div class="hero-glow glow-two"></div>
-
+    <section class="hero section-dark">
       <div class="container hero-grid">
+
         <div class="hero-content reveal">
           <div class="eyebrow">
-            <span class="eyebrow-dot"></span>
-            INOVASI • TEKNOLOGI • PENGEMBANGAN
+            <span class="eyebrow-pulse"></span>
+            TECHNOLOGY · BUSINESS · EDUCATION
           </div>
 
           <h1>
             Membangun Masa Depan
-            <span>Melalui Inovasi.</span>
+            <span class="gradient-text">Melalui Inovasi.</span>
           </h1>
 
           <p>
-            DHODO hadir sebagai ekosistem usaha yang bergerak dalam bidang
-            teknologi digital, perdagangan, pendidikan, dan pengembangan
-            sumber daya manusia.
+            DHODO merupakan ekosistem usaha yang bergerak dalam bidang
+            teknologi digital, perdagangan, pendidikan, dan pengembangan.
+            Menghubungkan ide menjadi solusi, serta peluang menjadi karya.
           </p>
 
           <div class="hero-actions">
             <a href="#unit" class="btn btn-primary">
-              Jelajahi Unit Usaha <span>↗</span>
+              Jelajahi Ekosistem <span>↗</span>
             </a>
-            <a href="#tentang" class="btn btn-outline">Tentang DHODO</a>
+            <a href="#tentang" class="btn btn-outline">
+              Tentang DHODO
+            </a>
           </div>
 
           <div class="hero-stats">
-            <div>
+            <div class="stat-item">
               <strong>03</strong>
               <span>Unit Usaha</span>
             </div>
-            <div class="stat-divider"></div>
-            <div>
+            <div class="stat-separator"></div>
+            <div class="stat-item">
               <strong>01</strong>
               <span>Ekosistem</span>
             </div>
-            <div class="stat-divider"></div>
-            <div>
+            <div class="stat-separator"></div>
+            <div class="stat-item">
               <strong>∞</strong>
               <span>Peluang Inovasi</span>
             </div>
@@ -89,86 +112,122 @@
         </div>
 
         <div class="hero-visual reveal">
-          <div class="hero-orbit orbit-outer"></div>
-          <div class="hero-orbit orbit-inner"></div>
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-orbit orbit-three"></div>
 
-          <div class="hero-center-card">
-            <div class="hero-logo">D</div>
+          <div class="hero-glass-card">
+            <div class="hero-logo-frame">
+              <img
+                src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+                alt="Logo asli DHODO"
+              >
+            </div>
             <h2>DHODO</h2>
             <p>Building Digital Ecosystem</p>
-            <div class="hero-color-line">
-              <span class="color-teal"></span>
-              <span class="color-red"></span>
-              <span class="color-green"></span>
+            <div class="three-color-line">
+              <span class="teal"></span>
+              <span class="red"></span>
+              <span class="green"></span>
             </div>
           </div>
 
-          <div class="floating-chip chip-one">
-            <span class="chip-icon teal-bg">⌘</span>
+          <div class="floating-label label-tech">
+            <span class="mini-icon mini-teal">⌘</span>
             <span>Technology</span>
           </div>
-          <div class="floating-chip chip-two">
-            <span class="chip-icon red-bg">▣</span>
+
+          <div class="floating-label label-business">
+            <span class="mini-icon mini-red">▣</span>
             <span>Business</span>
           </div>
-          <div class="floating-chip chip-three">
-            <span class="chip-icon green-bg">✦</span>
+
+          <div class="floating-label label-education">
+            <span class="mini-icon mini-green">✦</span>
             <span>Education</span>
           </div>
+
+          <span class="visual-dot dot-a"></span>
+          <span class="visual-dot dot-b"></span>
+          <span class="visual-dot dot-c"></span>
         </div>
+
       </div>
 
-      <a href="#tentang" class="scroll-indicator">
-        <span></span>
-        Gulir ke bawah
+      <a href="#tentang" class="scroll-cue">
+        <span class="scroll-mouse"></span>
+        <span>SCROLL TO EXPLORE</span>
       </a>
     </section>
 
-    <!-- TENTANG -->
+    <!-- ABOUT -->
     <section class="section about-section" id="tentang">
       <div class="container about-grid">
-        <div class="about-image-wrap reveal">
-          <div class="about-image-frame">
-            <img
-              src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
-              alt="Identitas DHODO"
-              class="about-image"
-            >
+
+        <div class="about-visual reveal">
+          <div class="about-glow"></div>
+          <div class="about-ring ring-one"></div>
+          <div class="about-ring ring-two"></div>
+          <div class="about-ring ring-three"></div>
+
+          <div class="about-logo-stage">
+            <div class="about-logo-inner">
+              <img
+                src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+                alt="Logo resmi DHODO"
+                class="about-main-logo"
+              >
+            </div>
           </div>
-          <div class="about-accent accent-teal"></div>
-          <div class="about-accent accent-red"></div>
-          <div class="about-accent accent-green"></div>
+
+          <div class="about-caption">
+            <span class="caption-dot"></span>
+            <span>ONE ECOSYSTEM · THREE PILLARS</span>
+          </div>
         </div>
 
         <div class="about-content reveal">
-          <div class="section-label">TENTANG KAMI</div>
-          <h2>Menghubungkan Ide,<br><span>Menciptakan Solusi.</span></h2>
+          <div class="section-label">TENTANG DHODO</div>
+          <h2>
+            Menghubungkan Ide,
+            <span class="gradient-text">Menciptakan Solusi.</span>
+          </h2>
 
           <p>
-            PT. Dhodo Web Developer merupakan perusahaan yang menjadi wadah
-            pengembangan berbagai lini usaha di bidang teknologi, bisnis,
-            pendidikan, dan pengembangan digital.
+            PT. Dhodo Web Developer merupakan perusahaan yang menjadi
+            wadah pengembangan berbagai lini usaha di bidang teknologi,
+            bisnis, pendidikan, dan pengembangan digital.
           </p>
 
           <p>
-            Melalui beberapa unit usaha yang saling melengkapi, DHODO
-            berkomitmen menghadirkan layanan dan solusi yang adaptif,
-            inovatif, serta memberikan manfaat bagi masyarakat.
+            Melalui unit usaha yang saling melengkapi, DHODO berkomitmen
+            menghadirkan layanan dan solusi yang adaptif, inovatif,
+            serta memberikan manfaat bagi masyarakat.
           </p>
+
+          <div class="about-highlight">
+            <span class="highlight-mark"></span>
+            <p>
+              Berbeda bidang, satu tujuan: tumbuh, berinovasi,
+              dan memberikan manfaat.
+            </p>
+          </div>
 
           <a href="#ekosistem" class="text-link">
             Kenali ekosistem kami <span>→</span>
           </a>
         </div>
+
       </div>
     </section>
 
-    <!-- UNIT USAHA -->
+    <!-- BUSINESS UNITS -->
     <section class="section units-section" id="unit">
       <div class="container">
+
         <div class="section-heading reveal">
           <div class="section-label">UNIT USAHA</div>
-          <h2>Tiga Pilar, <span>Satu Ekosistem.</span></h2>
+          <h2>Tiga Pilar, <span class="gradient-text">Satu Ekosistem.</span></h2>
           <p>
             Setiap unit memiliki fokus dan keunggulan masing-masing,
             bergerak bersama dalam satu ekosistem DHODO.
@@ -181,16 +240,16 @@
           <article class="business-card card-teal reveal">
             <div class="card-top">
               <div class="business-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
                   <rect x="3" y="4" width="18" height="13" rx="2"></rect>
                   <path d="M8 21h8M12 17v4M8 9l-2 2 2 2M16 9l2 2-2 2M13.5 8.5l-3 5"></path>
                 </svg>
               </div>
-              <span class="card-number">01</span>
+              <span class="card-number">01 / 03</span>
             </div>
 
             <div class="card-content">
-              <span class="unit-category">TEKNOLOGI & DIGITAL</span>
+              <span class="unit-category">TECHNOLOGY & DIGITAL</span>
               <h3>Dhodo Indonesia</h3>
               <p>
                 Layanan teknologi digital, pengembangan website,
@@ -200,52 +259,50 @@
                 Kunjungi Website <span>↗</span>
               </a>
             </div>
-            <div class="card-decoration"></div>
+            <div class="card-orb"></div>
           </article>
 
           <!-- DHOQI STORE -->
           <article class="business-card card-red reveal">
             <div class="card-top">
               <div class="business-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
                   <path d="M3 3h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L21 8H6"></path>
                   <circle cx="10" cy="20" r="1.5"></circle>
                   <circle cx="18" cy="20" r="1.5"></circle>
-                  <path d="M9 8h9M13.5 5v6M10.5 8l3-3 3 3"></path>
                 </svg>
               </div>
-              <span class="card-number">02</span>
+              <span class="card-number">02 / 03</span>
             </div>
 
             <div class="card-content">
-              <span class="unit-category">PERDAGANGAN & PRODUK</span>
+              <span class="unit-category">TRADE & PRODUCTS</span>
               <h3>Dhoqi Store</h3>
               <p>
                 Penyedia produk komputer, perangkat teknologi,
-                dan kebutuhan digital.
+                dan berbagai kebutuhan digital.
               </p>
               <a href="https://www.dhoqi.com" target="_blank" rel="noopener">
                 Kunjungi Website <span>↗</span>
               </a>
             </div>
-            <div class="card-decoration"></div>
+            <div class="card-orb"></div>
           </article>
 
           <!-- DOFIRI AL-MADURI -->
           <article class="business-card card-green reveal">
             <div class="card-top">
               <div class="business-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
                   <path d="m2 9 10-5 10 5-10 5L2 9Z"></path>
                   <path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6"></path>
-                  <path d="M9 20h6"></path>
                 </svg>
               </div>
-              <span class="card-number">03</span>
+              <span class="card-number">03 / 03</span>
             </div>
 
             <div class="card-content">
-              <span class="unit-category">PENDIDIKAN & PENGEMBANGAN</span>
+              <span class="unit-category">EDUCATION & DEVELOPMENT</span>
               <h3>Dofiri Al-Maduri</h3>
               <p>
                 Ruang pendidikan dan pengembangan melalui kursus,
@@ -255,36 +312,37 @@
                 Kunjungi Website <span>↗</span>
               </a>
             </div>
-            <div class="card-decoration"></div>
+            <div class="card-orb"></div>
           </article>
 
         </div>
       </div>
     </section>
 
-    <!-- EKOSISTEM -->
+    <!-- ECOSYSTEM -->
     <section class="section ecosystem-section" id="ekosistem">
       <div class="container">
+
         <div class="section-heading reveal">
           <div class="section-label">EKOSISTEM DHODO</div>
-          <h2>Saling Terhubung, <span>Saling Menguatkan.</span></h2>
+          <h2>Saling Terhubung, <span class="gradient-text">Saling Menguatkan.</span></h2>
           <p>
             Tiga unit usaha dengan bidang berbeda, terhubung dalam satu
             arah pengembangan di bawah PT. Dhodo Web Developer.
           </p>
         </div>
 
-        <div class="ecosystem-wrap reveal">
-          <div class="ecosystem-lines" aria-hidden="true">
-            <span class="line line-left"></span>
-            <span class="line line-right"></span>
-            <span class="line line-down"></span>
-          </div>
+        <div class="ecosystem-board reveal">
 
           <div class="ecosystem-parent">
-            <div class="parent-symbol">D</div>
-            <div>
-              <span class="parent-caption">PERUSAHAAN</span>
+            <div class="parent-logo">
+              <img
+                src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+                alt="Logo DHODO"
+              >
+            </div>
+            <div class="parent-info">
+              <span>PERUSAHAAN</span>
               <h3>PT. Dhodo Web Developer</h3>
               <a href="https://www.dhodo.co.id" target="_blank" rel="noopener">
                 www.dhodo.co.id ↗
@@ -292,22 +350,28 @@
             </div>
           </div>
 
+          <div class="connector-vertical"></div>
+          <div class="connector-horizontal">
+            <span></span><span></span><span></span>
+          </div>
+
           <div class="ecosystem-children">
 
             <a href="https://www.dhodo.id" target="_blank" rel="noopener" class="eco-item eco-teal">
               <div class="eco-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
                   <rect x="3" y="4" width="18" height="13" rx="2"></rect>
                   <path d="M8 21h8M12 17v4M8 9l-2 2 2 2M16 9l2 2-2 2M13.5 8.5l-3 5"></path>
                 </svg>
               </div>
               <h4>Dhodo Indonesia</h4>
               <span>Teknologi & Digital</span>
+              <small>01</small>
             </a>
 
             <a href="https://www.dhoqi.com" target="_blank" rel="noopener" class="eco-item eco-red">
               <div class="eco-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
                   <path d="M3 3h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L21 8H6"></path>
                   <circle cx="10" cy="20" r="1.5"></circle>
                   <circle cx="18" cy="20" r="1.5"></circle>
@@ -315,17 +379,19 @@
               </div>
               <h4>Dhoqi Store</h4>
               <span>Perdagangan & Produk</span>
+              <small>02</small>
             </a>
 
             <a href="https://www.dofiri.net" target="_blank" rel="noopener" class="eco-item eco-green">
               <div class="eco-icon">
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
                   <path d="m2 9 10-5 10 5-10 5L2 9Z"></path>
                   <path d="M6 11v5c3.5 3 8.5 3 12 0v-5M22 9v6"></path>
                 </svg>
               </div>
               <h4>Dofiri Al-Maduri</h4>
               <span>Pendidikan & Pengembangan</span>
+              <small>03</small>
             </a>
 
           </div>
@@ -333,34 +399,43 @@
       </div>
     </section>
 
-    <!-- VISI MISI -->
+    <!-- VISION & MISSION -->
     <section class="section vision-section" id="visi">
       <div class="container vision-grid">
+
         <div class="vision-heading reveal">
           <div class="section-label">ARAH PENGEMBANGAN</div>
-          <h2>Bergerak dengan <span>Tujuan.</span></h2>
+          <h2>Bergerak dengan <span class="gradient-text">Tujuan.</span></h2>
           <p>
-            Kami percaya bahwa kemajuan lahir dari visi yang jelas,
-            kolaborasi, dan keberanian untuk terus berkembang.
+            Kemajuan lahir dari visi yang jelas, kolaborasi,
+            integritas, dan keberanian untuk terus berkembang.
           </p>
+          <div class="vision-color-bars">
+            <span class="teal"></span>
+            <span class="red"></span>
+            <span class="green"></span>
+          </div>
         </div>
 
         <div class="vision-content">
+
           <article class="vision-card reveal">
             <div class="vision-index">01</div>
             <div>
+              <span class="vision-kicker">OUR DIRECTION</span>
               <h3>Visi</h3>
               <p>
-                Menjadi ekosistem usaha yang inovatif, adaptif, dan
-                berdaya saing dalam bidang teknologi, bisnis,
-                pendidikan, dan pengembangan masyarakat.
+                Menjadi ekosistem usaha yang inovatif, adaptif,
+                dan berdaya saing dalam bidang teknologi, bisnis,
+                pendidikan, serta pengembangan masyarakat.
               </p>
             </div>
           </article>
 
           <article class="vision-card reveal">
-            <div class="vision-index">02</div>
+            <div class="vision-index green-index">02</div>
             <div>
+              <span class="vision-kicker">OUR COMMITMENT</span>
               <h3>Misi</h3>
               <ul>
                 <li>Mengembangkan layanan dan produk yang berkualitas.</li>
@@ -370,73 +445,87 @@
               </ul>
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
-    <!-- NILAI -->
+    <!-- VALUES -->
     <section class="section values-section">
       <div class="container">
+
         <div class="section-heading reveal">
           <div class="section-label">NILAI KAMI</div>
-          <h2>Prinsip dalam <span>Setiap Langkah.</span></h2>
+          <h2>Prinsip dalam <span class="gradient-text">Setiap Langkah.</span></h2>
         </div>
 
         <div class="values-grid">
-          <div class="value-item reveal">
-            <div class="value-symbol value-teal">✦</div>
+
+          <article class="value-item reveal">
+            <div class="value-icon value-teal">✦</div>
             <h3>Inovasi</h3>
             <p>Terus menghadirkan gagasan dan solusi baru.</p>
-          </div>
-          <div class="value-item reveal">
-            <div class="value-symbol value-red">◇</div>
+          </article>
+
+          <article class="value-item reveal">
+            <div class="value-icon value-red">◇</div>
             <h3>Integritas</h3>
             <p>Menjaga kepercayaan melalui tanggung jawab.</p>
-          </div>
-          <div class="value-item reveal">
-            <div class="value-symbol value-green">↗</div>
+          </article>
+
+          <article class="value-item reveal">
+            <div class="value-icon value-green">↗</div>
             <h3>Kolaborasi</h3>
             <p>Berkembang bersama melalui kerja sama.</p>
-          </div>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- KONTAK -->
+    <!-- CONTACT -->
     <section class="section contact-section" id="kontak">
       <div class="container">
+
         <div class="contact-box reveal">
           <div class="contact-content">
-            <div class="section-label">TERHUBUNG BERSAMA DHODO</div>
-            <h2>Mari Bangun <span>Masa Depan</span> Bersama.</h2>
+            <div class="section-label">LET'S BUILD THE FUTURE</div>
+            <h2>Mari Bangun <span class="gradient-text">Masa Depan</span> Bersama.</h2>
             <p>
               Punya ide, peluang kerja sama, atau ingin mengenal lebih jauh
-              layanan kami? Mari mulai percakapan.
+              layanan kami? Mari mulai percakapan bersama DHODO.
             </p>
             <a href="https://wa.me/6289665922111" target="_blank" rel="noopener" class="btn btn-light">
               Hubungi Kami via WhatsApp <span>↗</span>
             </a>
           </div>
 
-          <div class="contact-visual" aria-label="Tiga bidang usaha DHODO">
+          <div class="contact-visual">
             <div class="contact-panel panel-teal">
-              <span class="panel-symbol">01</span>
+              <span class="panel-number">01</span>
+              <span class="panel-symbol">⌘</span>
               <span class="panel-name">Technology</span>
               <span class="panel-line"></span>
             </div>
+
             <div class="contact-panel panel-red">
-              <span class="panel-symbol">02</span>
+              <span class="panel-number">02</span>
+              <span class="panel-symbol">▣</span>
               <span class="panel-name">Business</span>
               <span class="panel-line"></span>
             </div>
+
             <div class="contact-panel panel-green">
-              <span class="panel-symbol">03</span>
+              <span class="panel-number">03</span>
+              <span class="panel-symbol">✦</span>
               <span class="panel-name">Education</span>
               <span class="panel-line"></span>
             </div>
-            <div class="contact-visual-caption">THREE PILLARS. ONE ECOSYSTEM.</div>
+
+            <div class="contact-caption">THREE PILLARS · ONE ECOSYSTEM</div>
           </div>
         </div>
+
       </div>
     </section>
 
@@ -445,11 +534,20 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-main">
+
       <div class="footer-brand">
         <a href="#top" class="brand footer-logo">
-          <span class="brand-mark">D</span>
-          <span class="brand-name">DHODO<span>.</span></span>
+          <img
+            src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+            alt="Logo DHODO"
+            class="brand-logo"
+          >
+          <span class="brand-text">
+            <strong>DHODO</strong>
+            <small>PT. Dhodo Web Developer</small>
+          </span>
         </a>
+
         <p>
           Membangun ekosistem teknologi, bisnis, pendidikan,
           dan pengembangan untuk masa depan.
@@ -480,6 +578,7 @@
           WhatsApp: 089665922111
         </a>
       </div>
+
     </div>
 
     <div class="container footer-bottom">
@@ -499,6 +598,7 @@
     <span class="wa-radar radar-teal"></span>
     <span class="wa-radar radar-red"></span>
     <span class="wa-radar radar-green"></span>
+
     <span class="wa-button">
       <svg viewBox="0 0 32 32" aria-hidden="true">
         <path d="M16 3.2A12.5 12.5 0 0 0 5.2 22.1L3.5 28.5l6.6-1.7A12.5 12.5 0 1 0 16 3.2Z"></path>
@@ -507,39 +607,47 @@
     </span>
   </a>
 
+  <!-- JAVASCRIPT -->
   <script>
-    // MENU MOBILE
+    // MOBILE MENU
     const menuToggle = document.getElementById("menuToggle");
     const navMenu = document.getElementById("navMenu");
 
     menuToggle.addEventListener("click", () => {
-      navMenu.classList.toggle("active");
+      const isOpen = navMenu.classList.toggle("active");
       menuToggle.classList.toggle("active");
+      menuToggle.setAttribute("aria-expanded", isOpen);
     });
 
     document.querySelectorAll(".nav-menu a").forEach(link => {
       link.addEventListener("click", () => {
         navMenu.classList.remove("active");
         menuToggle.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
       });
     });
 
-    // TAHUN OTOMATIS
-    document.getElementById("currentYear").textContent = new Date().getFullYear();
+    // AUTOMATIC YEAR
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
 
-    // ANIMASI SAAT SCROLL
-    const revealItems = document.querySelectorAll(".reveal");
+    // SCROLL REVEAL
+    const revealElements = document.querySelectorAll(".reveal");
 
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
 
-    revealItems.forEach(item => revealObserver.observe(item));
+      revealElements.forEach(element => observer.observe(element));
+    } else {
+      revealElements.forEach(element => element.classList.add("visible"));
+    }
   </script>
 
 </body>
